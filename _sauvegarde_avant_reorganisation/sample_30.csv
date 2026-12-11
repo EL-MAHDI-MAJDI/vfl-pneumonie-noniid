@@ -1,0 +1,31 @@
+Unnamed: 0,X_ray_image_name,Label,Dataset_type,Age,Gender,Location,Symptom_1,Symptom_2,Symptom_3,Symptom_4,Diagnosis,Notes,WBC_Count,CRP_Level
+505,IM-0649-0001.jpeg,Normal,TRAIN,80,Male,Nigeria,Mild cough,,,,Normal,"Patient from Nigeria, age 80, presenting with Mild cough.",7.9,5.6
+1926,person1333_bacteria_3384.jpeg,Pnemonia,TRAIN,89,Male,Liberia,Fever,,,,Pnemonia,"Patient from Liberia, age 89, presenting with Fever.",11.4,99.7
+4016,person492_bacteria_2084.jpeg,Pnemonia,TRAIN,50,Female,Cote d'Ivoire,Cough,Fatigue,Fever,,Pnemonia,"Patient from Cote d'Ivoire, age 50, presenting with Cough, Fatigue, Fever.",18.0,155.9
+511,IM-0644-0001-0002.jpeg,Normal,TRAIN,69,Female,Nigeria,No symptoms,Fatigue,,,Normal,"Patient from Nigeria, age 69, presenting with No symptoms, Fatigue.",4.7,7.4
+1621,person1028_bacteria_2960.jpeg,Pnemonia,TRAIN,81,Male,Senegal,Fatigue,Chest pain,Cough,Fever,Pnemonia,"Patient from Senegal, age 81, presenting with Fatigue, Chest pain, Cough, Fever, Shortness of breath.",15.9,136.6
+410,IM-0551-0001.jpeg,Normal,TRAIN,7,Female,Ghana,No symptoms,Mild cough,,,Normal,"Patient from Ghana, age 7, presenting with No symptoms, Mild cough.",8.9,4.8
+4851,person814_bacteria_2725.jpeg,Pnemonia,TRAIN,37,Male,Togo,Cough,Fever,Chest pain,Fatigue,Pnemonia,"Patient from Togo, age 37, presenting with Cough, Fever, Chest pain, Fatigue, Shortness of breath.",18.0,129.4
+3395,person387_bacteria_1769.jpeg,Pnemonia,TRAIN,32,Female,Burkina Faso,Cough,Chest pain,Fever,Shortness of breath,Pnemonia,"Patient from Burkina Faso, age 32, presenting with Cough, Chest pain, Fever, Shortness of breath.",15.5,159.0
+4364,person547_bacteria_2294.jpeg,Pnemonia,TRAIN,42,Female,Nigeria,Cough,Shortness of breath,,,Pnemonia,"Patient from Nigeria, age 42, presenting with Cough, Shortness of breath.",14.3,50.6
+5691,person114_bacteria_546.jpeg,Pnemonia,TEST,90,Female,Togo,Chest pain,Cough,,,Pnemonia,"Patient from Togo, age 90, presenting with Chest pain, Cough.",19.9,142.4
+5453,NORMAL2-IM-0256-0001.jpeg,Normal,TEST,44,Male,Burkina Faso,Mild cough,No symptoms,Fatigue,,Normal,"Patient from Burkina Faso, age 44, presenting with Mild cough, No symptoms, Fatigue.",9.1,8.6
+4164,person5_bacteria_16.jpeg,Pnemonia,TRAIN,32,Male,Nigeria,Fatigue,Chest pain,Shortness of breath,,Pnemonia,"Patient from Nigeria, age 32, presenting with Fatigue, Chest pain, Shortness of breath.",13.5,172.4
+149,IM-0367-0001.jpeg,Normal,TRAIN,48,Male,Senegal,No symptoms,Mild cough,Fatigue,,Normal,"Patient from Senegal, age 48, presenting with No symptoms, Mild cough, Fatigue.",7.5,3.0
+5791,person80_bacteria_390.jpeg,Pnemonia,TEST,36,Male,Nigeria,Fever,Fatigue,Chest pain,,Pnemonia,"Patient from Nigeria, age 36, presenting with Fever, Fatigue, Chest pain.",10.3,171.8
+1295,NORMAL2-IM-1301-0001.jpeg,Normal,TRAIN,62,Male,Burkina Faso,No symptoms,,,,Normal,"Patient from Burkina Faso, age 62, presenting with No symptoms.",4.6,4.8
+3097,person1869_bacteria_4745.jpeg,Pnemonia,TRAIN,29,Female,Nigeria,Shortness of breath,Fever,Chest pain,Fatigue,Pnemonia,"Patient from Nigeria, age 29, presenting with Shortness of breath, Fever, Chest pain, Fatigue, Cough.",17.4,90.5
+3271,person297_bacteria_1400.jpeg,Pnemonia,TRAIN,5,Male,Nigeria,Fever,Fatigue,,,Pnemonia,"Patient from Nigeria, age 5, presenting with Fever, Fatigue.",14.5,154.6
+1261,NORMAL2-IM-1271-0001.jpeg,Normal,TRAIN,9,Male,Nigeria,No symptoms,Mild cough,,,Normal,"Patient from Nigeria, age 9, presenting with No symptoms, Mild cough.",11.3,8.3
+287,IM-0500-0001.jpeg,Normal,TRAIN,32,Male,Senegal,Fatigue,Mild cough,No symptoms,,Normal,"Patient from Senegal, age 32, presenting with Fatigue, Mild cough, No symptoms.",6.1,5.2
+3922,person515_bacteria_2189.jpeg,Pnemonia,TRAIN,29,Male,Liberia,Shortness of breath,Cough,Fatigue,Chest pain,Pnemonia,"Patient from Liberia, age 29, presenting with Shortness of breath, Cough, Fatigue, Chest pain, Fever.",10.4,178.5
+17,IM-0170-0001.jpeg,Normal,TRAIN,60,Male,Senegal,No symptoms,,,,Normal,"Patient from Senegal, age 60, presenting with No symptoms.",11.7,8.8
+755,NORMAL2-IM-0587-0001-0002.jpeg,Normal,TRAIN,81,Female,Senegal,Fatigue,,,,Normal,"Patient from Senegal, age 81, presenting with Fatigue.",8.7,2.3
+305,IM-0487-0001.jpeg,Normal,TRAIN,93,Male,Guinea,Mild cough,,,,Normal,"Patient from Guinea, age 93, presenting with Mild cough.",6.0,8.4
+4242,person581_bacteria_2392.jpeg,Pnemonia,TRAIN,62,Female,Ghana,Cough,Fever,Shortness of breath,Chest pain,Pnemonia,"Patient from Ghana, age 62, presenting with Cough, Fever, Shortness of breath, Chest pain, Fatigue.",11.2,159.5
+5517,NORMAL2-IM-0370-0001.jpeg,Normal,TEST,36,Male,Ghana,Mild cough,No symptoms,,,Normal,"Patient from Ghana, age 36, presenting with Mild cough, No symptoms.",5.0,9.2
+109,IM-0240-0001.jpeg,Normal,TRAIN,97,Male,Senegal,Mild cough,No symptoms,Fatigue,,Normal,"Patient from Senegal, age 97, presenting with Mild cough, No symptoms, Fatigue.",8.2,4.2
+2460,person1447_bacteria_3741.jpeg,Pnemonia,TRAIN,52,Male,Liberia,Fever,Fatigue,Chest pain,Shortness of breath,Pnemonia,"Patient from Liberia, age 52, presenting with Fever, Fatigue, Chest pain, Shortness of breath, Cough.",17.7,67.7
+5435,NORMAL2-IM-0287-0001.jpeg,Normal,TEST,53,Female,Ghana,No symptoms,Fatigue,,,Normal,"Patient from Ghana, age 53, presenting with No symptoms, Fatigue.",11.7,3.9
+2928,person262_bacteria_1226.jpeg,Pnemonia,TRAIN,3,Female,Ghana,Fever,Cough,Shortness of breath,,Pnemonia,"Patient from Ghana, age 3, presenting with Fever, Cough, Shortness of breath.",16.5,107.6
+4424,person534_bacteria_2251.jpeg,Pnemonia,TRAIN,83,Male,Senegal,Cough,Chest pain,Shortness of breath,Fever,Pnemonia,"Patient from Senegal, age 83, presenting with Cough, Chest pain, Shortness of breath, Fever, Fatigue.",17.9,115.5

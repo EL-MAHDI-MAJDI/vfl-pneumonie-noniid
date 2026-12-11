@@ -1,0 +1,27 @@
+{
+  "meta_columns": [
+    "age",
+    "wbc",
+    "male",
+    "sym_Fatigue",
+    "sym_Fever",
+    "sym_Shortness of breath",
+    "sym_Cough",
+    "sym_Chest pain",
+    "sym_No symptoms",
+    "sym_Mild cough",
+    "loc_Burkina Faso",
+    "loc_Cote d'Ivoire",
+    "loc_Ghana",
+    "loc_Guinea",
+    "loc_Liberia",
+    "loc_Mali",
+    "loc_Nigeria",
+    "loc_Senegal",
+    "loc_Sierra Leone",
+    "loc_Togo"
+  ],
+  "sym_q": 0.7,
+  "wbc_noise": 6.0,
+  "img_size": 128
+}

@@ -1,0 +1,29 @@
+# --- environnement et caches ---
+venv/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.vscode/
+.idea/
+
+# --- outils a usage unique (reorganisation du dossier) ---
+_sauvegarde_avant_reorganisation/
+reorganisation_log.json
+
+# --- donnees : a telecharger / regenerer (voir README) ---
+data/*
+!data/.gitkeep
+
+# --- resultats de test sans interet ---
+results/runs/
+results/attacks_test/
+
+# --- fichiers temporaires LaTeX ---
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+rapport/*.log
